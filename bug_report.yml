@@ -1,0 +1,22 @@
+name: Bug report
+description: Report a reproducible issue using synthetic data.
+body:
+  - type: textarea
+    id: behavior
+    attributes:
+      label: Expected and actual behavior
+      description: Do not include real ticket content, customer details, or credentials.
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Package version
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Minimal reproduction with synthetic data
+    validations:
+      required: true
